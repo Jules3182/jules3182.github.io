@@ -75,6 +75,19 @@ body {
     grid-column: span 2;
 }
 
+.prominent-more-wide {
+    grid-column: span 3;
+}
+
+.prominent-ultra-wide {
+    grid-column: span 4;
+}
+
+.prominent-ultra-tall {
+    grid-row: span 4;
+    grid-column: span 2;
+}
+
 .prominent-wide-large {
     grid-column: span 4;
     grid-row: span 2;
