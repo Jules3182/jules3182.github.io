@@ -2,14 +2,33 @@ body {
     overflow: scroll;
 }
 
+.full > .infobox {
+    width: min(88%, 1500px);
+    margin-inline: auto;
+}
+
+@media (max-width: 700px) {
+    .full > .infobox {
+        width: calc(100% - 1.5rem);
+    }
+}
+
 .portfolio-main {
     width: 100%;
+    display: flow-root;
 }
 
 .category-buttons {
-    float: left;
+    float: none;
+    clear: both;
     width: 100%;
-    display: inline;
+    display: block;
+    text-align: center;
+}
+
+.category-buttons .cat-row {
+    width: min(100%, 700px);
+    margin-inline: auto;
 }
 
 .photo-grid {
@@ -176,4 +195,13 @@ body {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
+}
+
+@media (max-width: 700px) {
+    .category-buttons .cat-row {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-inline: 0;
+    }
 }
