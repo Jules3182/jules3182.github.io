@@ -27,18 +27,13 @@ This is my personal website, if you are reading this enjoy :)
 
 <body>
     <!--- Modal for the PGP Key --->
-    <div id="pgpModal" class="modal">
+    <div id="pgpModal" class="modal" aria-hidden="true">
 
         <!-- Modal content -->
-        <div class="modal-content">
-            <h1 class="sub-title centered">Interesting... What could you ever want that for?</h1>
-            <p class="pubkey">-----BEGIN PGP PUBLIC KEY BLOCK-----</p>
-            <p>
-                <!-- Need New public PGP key -->
-            </p>
-            -----END PGP PUBLIC KEY BLOCK-----
-            <span class="close sub-title">&times;</span>
-            </p>
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="pgpTitle" tabindex="-1">
+            <button class="close sub-title" type="button" aria-label="Close PGP information">&times;</button>
+            <h1 id="pgpTitle" class="sub-title centered">PGP Public Key</h1>
+            <p class="pubkey">The public key is not available on this page yet.</p>
         </div>
 
     </div>
@@ -53,23 +48,21 @@ This is my personal website, if you are reading this enjoy :)
                         <div class="dot white d2"></div>
                         <div class="dot d3"><a href="readme.md"> </a></div>
                     </div>
-                        <ul class="mobile-menu menu-list">
-                            <li class="mob-butt"><a class="nav-el neon-o nav-txt mbt" href="/portfolio/index.html">Portfolio</a></li>
-                            <li class="mob-butt"><a class="nav-el neon-o nav-txt mbt" href="/projects/index.html">Projects</a></li>
-                            <li class="mob-butt"><a class="nav-el neon-o nav-txt mbt" href="resources.html">resources</a></li>
-                            <li class="mob-butt">
-                                <div class="dropdown">
-                                    <a class="dropbtn nav-el neon-o nav-txt mbt">Other 
-                                        <i class="fa fa-caret-down"></i>
-                                    </a>
-                                    <div class="dropdown-content">
-                                        <a class="nav-el neon-o nav-txt" href="#">Resume</a>
-                                        <a class="nav-el neon-o nav-txt" href="../recipes/index.html">Recipes</a>
-                                        <a class="nav-el neon-o nav-txt" href="../HXN/index.html">Hexenring</a>
-                                    </div>
+                    <ul class="mobile-menu menu-list">
+                        <li class="mob-butt"><a class="nav-el neon-o nav-txt mbt" href="/portfolio/index.html">Portfolio</a></li>
+                        <li class="mob-butt"><a class="nav-el neon-o nav-txt mbt" href="/projects/index.html">Projects</a></li>
+                        <li class="mob-butt"><a class="nav-el neon-o nav-txt mbt" href="resources.html">resources</a></li>
+                        <li class="mob-butt">
+                            <div class="dropdown">
+                                <a class="dropbtn nav-el neon-o nav-txt mbt">Other <i class="fa fa-caret-down"></i></a>
+                                <div class="dropdown-content">
+                                    <a class="nav-el neon-o nav-txt" href="#">Resume</a>
+                                    <a class="nav-el neon-o nav-txt" href="../recipes/index.html">Recipes</a>
+                                    <a class="nav-el neon-o nav-txt" href="../HXN/index.html">Hexenring</a>
                                 </div>
-                            </li>
-                        </ul>
+                            </div>
+                        </li>
+                    </ul>
                     <div class="centered mainttext">
                         <img src="images/fulls/pp.jpg" class="circular  centered">
                         <br><br>
@@ -101,7 +94,7 @@ This is my personal website, if you are reading this enjoy :)
 
                                 <li class="page-l tooltip"><span class="tooltiptext neon">Github</span><a href="https://github.com/Jules3182"><i class="fa-brands fa-github"></i></a></li>
 
-                                <li class="page-l tooltip click-curse" id="ModalBtn"><span class="tooltiptext neon">PGP</span><a><i class="fa-solid fa-key"></i></a></li>
+                                <li class="page-l tooltip click-curse pgp-trigger" role="button" tabindex="0" aria-haspopup="dialog"><span class="tooltiptext neon">PGP</span><a><i class="fa-solid fa-key"></i></a></li>
 
                                 <li class="page-l tooltip"><span class="tooltiptext neon">Email</span><a href=""><i class="fa-solid fa-envelope"></i></a></li>
 
@@ -120,14 +113,12 @@ This is my personal website, if you are reading this enjoy :)
             <div class="column c2 stuck">
                 <!-- Nav Bar -->
                 <ul class="navbar">
-                    <li class=""><a class="nav-el neon-o liquid-glass" href="/portfolio/index.html">Portfolio</a></li>
-                    <li class=""><a class="nav-el neon-o liquid-glass" href="/projects/index.html">Projects</a></li>
-                    <li class=""><a class="nav-el neon-o liquid-glass" href="resources.html">resources</a></li>
-                    <li class="">
+                    <li><a class="nav-el neon-o liquid-glass" href="/portfolio/index.html">Portfolio</a></li>
+                    <li><a class="nav-el neon-o liquid-glass" href="/projects/index.html">Projects</a></li>
+                    <li><a class="nav-el neon-o liquid-glass" href="resources.html">resources</a></li>
+                    <li>
                         <div class="dropdown">
-                            <a class="dropbtn nav-el neon-o liquid-glass">Other 
-                                <i class="fa fa-caret-down"></i>
-                            </a>
+                            <a class="dropbtn nav-el neon-o liquid-glass">Other <i class="fa fa-caret-down"></i></a>
                             <div class="dropdown-content">
                                 <a class="nav-el neon-o nav-txt" href="#">Resume</a>
                                 <a class="nav-el neon-o nav-txt" href="../recipes/index.html">Recipes</a>
@@ -136,11 +127,7 @@ This is my personal website, if you are reading this enjoy :)
                         </div>
                     </li>
                 </ul>
-
-
-
-                <br>
-                <br><br><br>
+                <br><br><br><br>
                 <div class="propper">
 
                     <pre class="ascii-title">
@@ -163,7 +150,7 @@ __      ___                ____        __
 
                         <li class="page-l tooltip"><span class="tooltiptext neon liquid-glass">Github</span><a href="https://github.com/Jules3182"><i class="fa-brands fa-github"></i></a></li>
 
-                        <li class="page-l tooltip click-curse" id="ModalBtn"><span class="tooltiptext neon liquid-glass">PGP</span><a><i class="fa-solid fa-key"></i></a></li>
+                        <li class="page-l tooltip click-curse pgp-trigger" role="button" tabindex="0" aria-haspopup="dialog"><span class="tooltiptext neon liquid-glass">PGP</span><a><i class="fa-solid fa-key"></i></a></li>
 
                         <li class="page-l tooltip"><span class="tooltiptext neon liquid-glass">Email</span><a href=""><i class="fa-solid fa-envelope"></i></a></li>
 
@@ -177,4 +164,5 @@ __      ___                ____        __
     <br><br><br><br>
 </body>
 <script type="text/javascript" src="./js/dropdown-mob.js"></script>
+<script type="text/javascript" src="./js/pgp-modal.js"></script>
 </html>
